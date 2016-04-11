@@ -13,7 +13,8 @@ To get started with making your first contribution, choose the ticket you want t
 ## Communicate with the team
 There is various mean to communicate with the team and all helpers. 
 - You can communicate through GitHub itself with comments.
-- You can communicate in the group discussion on Slack : https://manga-team.slack.com, ask an admin to invite you (such as [Alidou](https://github.com/Alidou))
+- You can communicate in the group discussion on Slack: https://manga-team.slack.com, ask an admin to invite you (such as [Alidou](https://github.com/Alidou))
+- You can comment on the mockups of each pages reflecting: http://www.ninjamock.com/s/83Q6S
 
 ## Roadmap
 ### V1
