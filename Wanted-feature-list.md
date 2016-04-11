@@ -4,8 +4,8 @@ On this page is listed all the feature we plan or consider planning to implement
 
 [Currently under construction and translation]
 
-## Fonctionnalités 
-# Manga 
+# Fonctionnalités 
+## Manga 
 - Lire chapitre manga 
 - Liste de lecture 
 - Filtrage des mangas  : Lu/non lu, Récent/Mis à jour, Par langue, One Shot / Serie, A voir plus tard (flag spécial accessible depuis les résultats de la recherche), Parution terminée / en cours / en pause, Custom => voir question 2,
