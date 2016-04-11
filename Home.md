@@ -33,7 +33,7 @@ The V2 is set to be done by the end of [Please insert date here], it should cont
 - Social and in-site sharing
 - Viewing lists
 
-## Current **messy** breakdoww of wanted features:
+## Current **messy** breakdoww of wanted features (copy paste):
 Analyse 
 Fonctionnalités 
 Manga 
