@@ -83,7 +83,28 @@ On this page is listed all the feature we plan or consider planning to implement
        * By Tag
    * For a chapter
 * Sharing    
-
+    * Of viewing lists
+    * Of favorites
+    * Of user ratings
+    * Of search results
+    * Of reviews
+    * Of forum topics
+* Send or get recommandations
+    * To/From users
+    * From the recommandation engine (users can interect with the recommandation engine by deleting or sorting by preference his recommandations)
+* Comments (Comment section for each manga)    * 
+    * Downvoting and upvoting comments
+* Forums (A forum for each manga)
+    * Auto-created topics (Last chapter, Discuss the tags...)
+    * User-created topics 
+* Feedback manager (ex : https://protonmail.uservoice.com/forums/284483-feedback )
+    * Allow user to propose new features or alert on bugs
+    * Users vote for each new features (one vote by feature, 5 votes per user) to indicate popularity
+    *Users vote for each bugs (one vote by bug, 5 votes per user) to indicate fixing priority
+    * Staff answer for each feature/bug reviewed
+    * User comments on each feature/bug
+    * Status tags on feedback headlines (in review, in planning, in dev, closed, done)
+    
 ## Animes
 ## Light novels
 ## Accounts
