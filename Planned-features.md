@@ -116,6 +116,40 @@ On this page is listed all the feature we plan or consider planning to implement
     * Of a page / video timestamp
     * Page / Video timestamp annotation
     * Extract a portion of a page / video (as a gif)
+* Export / Download
+    * Media item in .mango format (crypted)
+    * Favorite list
+    * Saved Search results list
+* Import data from concurrents 
+    * Vieving list
+* Statistics
+    * For a user (on his profile page)
+    * For a provider
+    * For the website
+* General News feed
+    * New media item
+    * Interviews
+    * Hyatus
+    * Come backs
+    * Related media new realease (like OAV or live action movie for a manga)
+    * Parodies
+    * Reviews selected or redacted by a moderator
+    * Tags system for the news (added by the creator of the news ot automatically assigned)
+* Recommended News feed
+    * Based on favorites
+    * Based on high ratings gave by the user
+    * Based on viewing lists
+    * Based on saved result lists
+* Offline reading / viewing
+    * See Export / Download
+* Godfather system / Recommending Mango to friends and relatives
+    * Get bonuses from a recommendation
+    * Less / No advert for a week
+    * Access to godfathers only features
+    * Ranking system with design associated with each rank on the profile or on each posts
+* 
+* 
+
 ## Animes
 ## Light novels
 ## Accounts
