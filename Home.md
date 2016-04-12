@@ -45,4 +45,4 @@ _All media presents to the site belong to their rightful owners and should be on
 
 In the future, we plan to develop features and partnerships in order to allow full legal consultation of all media against fair remuneration to the entitled party.
 
-For any concern about legal matter, please feel free to reach us on mangoprojectteam@gmail.com.
+For any concern about legal matter, partnership offers or remuneration system proposal please feel free to reach us on mangoprojectteam@gmail.com.
