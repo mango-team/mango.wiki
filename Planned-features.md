@@ -171,6 +171,13 @@ On this page is listed all the feature we plan or consider planning to implement
     * Add / Delete components
     * Change the size of components (width, height)
 
+## Music
+* Play music in the background
+* Playlists proposed by the team
+* Widgets of Japanese/Corean/Chinese musics
+* Spotify widget with japanese playlists
+* TuneIn widget (e.g : http://tunein.com/radio/Japanese-Music-g151/ )
+
 ## Accounts
  * Simple Authentification
      * Login / Password
