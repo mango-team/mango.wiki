@@ -35,4 +35,4 @@ The V2 is set to be done by the end of [Please insert date here], it should cont
 - Viewing lists
 
 ## Current **messy** breakdown of wanted features :
-See the [wanted features list](https://github.com/mango-team/mango/wiki/Wanted-feature-list)
+See the [planned features list](https://github.com/mango-team/mango/wiki/Planned-features)
