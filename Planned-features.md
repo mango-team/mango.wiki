@@ -90,8 +90,8 @@ On this page is listed all the feature we plan or consider planning to implement
     * Of reviews
     * Of forum topics
 * Send or get recommandations
-    * To/From users
-    * From the recommandation engine (users can interect with the recommandation engine by deleting or sorting by preference his recommandations)
+    * To / From users
+    * From the recommandation engine (users can interact with the recommandation engine by deleting or sorting by preference his recommandations)
 * Comments (Comment section for each manga)    * 
     * Downvoting and upvoting comments
 * Forums (A forum for each manga)
