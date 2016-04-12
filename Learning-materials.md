@@ -12,7 +12,7 @@
 
 **Redux**
 
-*[Awesome Redux](https://github.com/xgrommx/awesome-redux)
+* [Awesome Redux](https://github.com/xgrommx/awesome-redux)
 
 **Material UI**
 
