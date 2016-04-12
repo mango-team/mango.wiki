@@ -1,3 +1,7 @@
+# Welcome to the Planned features list [Currently under construction and translation]
+
+On this page is listed all the feature we plan or consider planning to implement in the Mango project.
+
 ## Mangas
 1) Reading Mangas
 * See information about the manga
