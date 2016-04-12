@@ -6,7 +6,13 @@ First of all thanks for deciding or considering contributing to this awesome pro
 
 The Mango project is written in Javascript with technologies such as NodeJS, ReactJS and Redux.
 
-Mango is a website thriving to offer a **modern**, **clean**, **fast**, **reliable**, **up to date** and **responsive** website to consult, read and watch various media such as mangas, animes and more by merging outside sources of said media (aka providers) such as MangaReader, MangaFox and more.
+Mango is a website thriving to offer a *modern*, *clean*, *fast*, *reliable*, *up to date* and *responsive* website using the latest technologies.
+Mango plans to offer services such as consulting, reading and watching various media such as mangas, animes, light novels and more by merging outside sources of said media (aka providers) such as MangaReader, MangaFox and more.
+As such, Mango will not own nor store on his server any data accessible through the site. 
+
+_All media present to the site belong to their rightful rightholders and should be only consulted after purchase of said media._
+
+In the future, we plan to develop features and partnerships in order to allow consultation of all media against fair remuneration to the entitled party.
 
 To get started with making your first contribution, choose the ticket you want to work on. After that, we have guides on the code format and style guidelines we use in the code. Once you finish writing your code, we have documentation to help you test and verify your change.
 
