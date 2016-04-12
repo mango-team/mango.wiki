@@ -104,7 +104,18 @@ On this page is listed all the feature we plan or consider planning to implement
     * Staff answer for each feature/bug reviewed
     * User comments on each feature/bug
     * Status tags on feedback headlines (in review, in planning, in dev, closed, done)
-    
+* Public review
+    * Popularity of review by scoring system
+    * Review for each media item (for each mangas, animes, light novels...)
+    * Comments on reviews
+    * Reviews are modreated ? or crowd moderation by up/downvotes?
+    * Draft system
+* Favorite
+    * Of a media item
+    * Of a chapter
+    * Of a page / video timestamp
+    * Page / Video timestamp annotation
+    * Extract a portion of a page / video (as a gif)
 ## Animes
 ## Light novels
 ## Accounts
