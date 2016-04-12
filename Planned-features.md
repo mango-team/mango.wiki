@@ -3,13 +3,12 @@
 
 On this page is listed all the feature we plan or consider planning to implement in the Mango project.
 
-## Mangas
-1) Reading Mangas
-* See information about the manga
+## Media
+* See information about the media
     * Description
     * Authors
-    * List of chapters
-    * Websites providers
+    * List of chapters / episodes
+    * Websites providing
     * Translators
     * Buying information
 * My Library
@@ -22,11 +21,11 @@ On this page is listed all the feature we plan or consider planning to implement
         * Read Later 
         * Custom
         * In color / Black and White
-        * Manga / Manhwa / Manhua / BD / Comic Book
+        * Manga / Manhwa / Manhua / Franco-Belgian Comics/ US Comics / Anime / Live action film / Drama
         * Amateur / Professional
-    * Sync between Web and Mobile Applications
-* Be notified of new chapters
-    * Show when the chapter was found e.g: "12 minutes ago"
+    * Sync between Web and Mobile Applications => website responsive and same account
+* Be notified of new chapters / episode
+    * Show when the chapter / episode was updated e.g: "12 minutes ago"
 * Be notified where a modification was done in a chapter
     * Show when the chapter was modified e.g: "12 minutes ago"
     * Show the reason it was modified e.g: "Better translations".
@@ -51,8 +50,8 @@ On this page is listed all the feature we plan or consider planning to implement
     * Community
 * Search for similar mangas
     * Based on the description
-    * The Genra
-    * Culture (Manga/Manhua/...)
+    * Type
+    * Culture (Manga/Manwa/Manhua/Comics/Frenco-Belgian comics...)
     * Authors 
     * Tags
     * Community
@@ -62,15 +61,15 @@ On this page is listed all the feature we plan or consider planning to implement
 * Listing of all mangas available for a provider
 * Lising of all mangas available in a language
 * Rate mangas
-* Favouriting a manga
-* Tag mangas 
+* Add to favorite
+* Add a tag
     * Tag proposed and validated by the community
-* Filter adult content
+* Filter adult content and unliked content (for people not liking ecchi or yaoi for example)
 * Search 
-    * For a manga
+    * For a media
        * By name 
        * By description
-       * By genra (Shojo, Shonen, Seinnen, ...)
+       * By type (Shojo, Shonen, Seinnen, ...)
        * By author
        * By popularity
            * In Mango
@@ -81,6 +80,7 @@ On this page is listed all the feature we plan or consider planning to implement
        * By language
        * By similarity
        * By Tag
+       * By author, artist, animation studio ... (people involved in producing the media)
    * For a chapter
 * Sharing    
     * Of viewing lists
@@ -91,7 +91,7 @@ On this page is listed all the feature we plan or consider planning to implement
     * Of forum topics
 * Send or get recommandations
     * To / From users
-    * From the recommandation engine (users can interact with the recommandation engine by deleting or sorting by preference his recommandations)
+    * From the recommendation engine (users can interact with the recommendation engine by deleting or sorting by preference his recommendations)
 * Comments (Comment section for each manga)    * 
     * Downvoting and upvoting comments
 * Forums (A forum for each manga)
@@ -147,11 +147,30 @@ On this page is listed all the feature we plan or consider planning to implement
     * Less / No advert for a week
     * Access to godfathers only features
     * Ranking system with design associated with each rank on the profile or on each posts
-* 
-* 
+* Premium / Paid Subscription
+    * Improved confort
+        * Offline download of chapter (see Export / Download)
+        * No ads
+    * Improved design and user coolness
+        * Special rank on the website (ex : dark mighty wicked blazing ninja samurai warrior of awesomeness)
+        * Ribbon, or icon on the user's avatar (ex : crown, diamond...)
+    * Exclusive features
+        * Personnalises musics for each manga (ex : musics of the animes or custom playlist devised on purpose)
+        * Easy access to country specific content if any (for example, user adds other country of residence)
+* Link to the related content of the media item (the manga for the anime, the anime or light novel for the manga etc...)
+* Consult the profile of a author, designer or realisator of a media item
+* Themes (css changes of the site)
+    * List of themes made by the team (different CSS)
+    * Page to let the user change the theme (if user defined it choose his CSS over the normal one)
+    * Export and/or share a theme on social media
+* Private browsing (when activated doesn't record history)
+* History or part of the history can be deleted
+* Flux RSS
+* Allow user to change his homepage layout to his taste
+    * Order components
+    * Add / Delete components
+    * Change the size of components (width, height)
 
-## Animes
-## Light novels
 ## Accounts
  * Simple Authentification
      * Login / Password
