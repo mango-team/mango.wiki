@@ -2,7 +2,7 @@
 
 This wiki is a guide to contributing to the Mango open-source project. 
 
-First of all thanks for deciding or considering contributing to this awesome project!
+First of all thanks for deciding or considering contributing to this awesome project !
 
 The Mango project is written in Javascript with technologies such as NodeJS, ReactJS and Redux.
 
