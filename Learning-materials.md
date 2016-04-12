@@ -20,7 +20,11 @@
 * [Github](https://github.com/callemall/material-ui)
 
 **ElasticSearch**
+[Official documentation](https://www.elastic.co/guide/index.html)
+[ElasticSearch + MongoDB](https://blog.zenithar.org/post/2013/10/19/persistance-mongodb-indexation-elasticsearch/)
 
 **Flexbox**
 
 **MongoDb**
+[Official documentation](https://docs.mongodb.org/manual/introduction/)
+[ElasticSearch + MongoDB](https://blog.zenithar.org/post/2013/10/19/persistance-mongodb-indexation-elasticsearch/)
