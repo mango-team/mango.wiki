@@ -36,9 +36,6 @@ The V2 is set to be done by the end of [Please insert date here], it should cont
 * Social and in-site sharing
 * Viewing lists
 
-## Breakdown of the planned features :
-See the [planned features list](https://github.com/mango-team/mango/wiki/Planned-features)
-
 ## Legal Standpoint
 Mango do not own nor store any media data accessible through the site on their servers the data is stored on third party servers and belong to their rightful owners.
 
