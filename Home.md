@@ -34,5 +34,5 @@ The V2 is set to be done by the end of [Please insert date here], it should cont
 - Social and in-site sharing
 - Viewing lists
 
-## Current **messy** breakdown of wanted features :
+## Breakdown of the planned features :
 See the [planned features list](https://github.com/mango-team/mango/wiki/Planned-features)
