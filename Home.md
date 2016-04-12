@@ -9,7 +9,7 @@ The Mango project is written in Javascript with technologies such as NodeJS, Rea
 Mango is a website thriving to offer a *modern*, *clean*, *fast*, *reliable*, *up to date* and *responsive* website using the latest technologies.
 Mango plans to offer services such as consulting, reading and watching various media such as mangas, animes, light novels and more by aggregating outside sources of said media (aka providers) such as MangaReader, MangaFox and more.
 
-To get started with making your first contribution, choose the ticket you want to work on. After that, we have guides on the code format and style guidelines we use in the code. Once you finish writing your code, we have documentation to help you test and verify your change.
+To get started with making your first contribution, choose the issue you want to work on or create a new issue to be approved. After that, we have guides on the code format and style guidelines we use in the code. Once you finish writing your code, we have documentation to help you test and verify your change.
 
 ## Communicate with the team
 There is various mean to communicate with the team and all helpers. 
