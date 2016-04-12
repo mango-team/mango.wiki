@@ -1,4 +1,5 @@
-# Welcome to the Planned features list [Currently under construction and translation]
+# Welcome to the Planned features list 
+[Currently under construction and translation]
 
 On this page is listed all the feature we plan or consider planning to implement in the Mango project.
 
