@@ -39,10 +39,10 @@ The V2 is set to be done by the end of [Please insert date here], it should cont
 See the [planned features list](https://github.com/mango-team/mango/wiki/Planned-features)
 
 ## Legal Standpoint
-Mango do not own nor store any media data accessible through the site on his server 
+Mango do not own nor store any media data accessible through the site on their servers the data is stored on third party servers and belong to their rightful owners.
 
-_All media present to the site belong to their rightful rightholders and should be only consulted after purchase of said media or for preview purpose only._
+_All media presents to the site belong to their rightful owners and should be only consulted after purchase of said media or for preview purpose only._
 
-In the future, we plan to develop features and partnerships in order to allow consultation of all media against fair remuneration to the entitled party.
+In the future, we plan to develop features and partnerships in order to allow full legal consultation of all media against fair remuneration to the entitled party.
 
 For any concern about legal matter, please feel free to join us on mangoprojectteam@gmail.com.
