@@ -171,6 +171,7 @@ For now, planned medias are mangas and animes, in the future, we might plan tro 
     * Order components
     * Add / Delete components
     * Change the size of components (width, height)
+* Read media in torrent files (epubs first)
 
 ## Music
 * Play music in the background
