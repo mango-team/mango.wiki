@@ -4,7 +4,7 @@ This wiki is a guide to contributing to the Mango open-source project.
 
 First of all thanks for deciding or considering contributing to this awesome project !
 
-The Mango project is written in Javascript with technologies such as [NodeJS](https://nodejs.org/en/), [ReactJS](https://facebook.github.io/react/) and [Redux](http://redux.js.org/)for the web dev and [React Native](https://facebook.github.io/react-native/) for the mobile dev.
+The Mango project is written in Javascript with technologies such as [NodeJS](https://nodejs.org/en/), [ReactJS](https://facebook.github.io/react/) and [Redux](http://redux.js.org/) for the web dev and [React Native](https://facebook.github.io/react-native/) for the mobile dev.
 
 Mango is a website thriving to offer a *modern*, *clean*, *fast*, *reliable* and *responsive* website using the latest technologies.
 
