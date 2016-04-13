@@ -4,6 +4,7 @@
 On this page is listed all the feature we plan or consider planning to implement in the Mango project.
 
 ## Media
+For now, planned medias are mangas and animes, in the future, we might plan tro add light novels, dramas and even comics, or books.
 * See information about the media
     * Description
     * Authors
