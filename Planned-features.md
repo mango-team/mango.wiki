@@ -98,6 +98,10 @@ For now, planned medias are mangas and animes, in the future, we might plan tro 
 * Forums (A forum for each manga)
     * Auto-created topics (Last chapter, Discuss the tags...)
     * User-created topics 
+*¨Chat system for users 
+    * Creation of chat rooms by the users
+    * Private and public chat rooms
+    * Few chat rooms created by the admin (like general, manga, anime, light novel, bugs...)
 * Feedback manager (ex : https://protonmail.uservoice.com/forums/284483-feedback )
     * Allow user to propose new features or alert on bugs
     * Users vote for each new features (one vote by feature, 5 votes per user) to indicate popularity
