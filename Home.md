@@ -20,21 +20,51 @@ There is various mean to communicate with the team and all helpers.
 
 ## Roadmap
 ### V1
-The V1 is set to be done by the end of April, it should contains the following features (note: need to breakdown these) :
-* Read a manga 
-* Search for a manga
-* Add manga to favorite
-* Account creation
-* History of readings
-* Subscribe to a provider
+The V1 is set to be done by the end of April, it should contains the following features :
+* Site navigation and layout
+* Populate database with mangas from some providers
+* Search for a manga (guest)
+* Consult manga detail page (guest)
+* Read a manga (guest)
+* Browse the mangas (guest)
+* Account creation (guest)
+* Home page recommendations (logged user)
+* Suscribe to a manga (logged user)
+* Viewing history (logged user)
 
 ### V2
 The V2 is set to be done by the end of [Please insert date here], it should contains the following features :
-* Watch an anime
-* Home page News
-* Statistics
-* Social and in-site sharing
-* Viewing lists
+* Populate database with more mangas from other providers
+* Populate database with animes from some providers
+* Search for an anime (guest)
+* Consult anime detail page (guest)
+* Watch an anime (guest)
+* Browse the animes(guest)
+* News in Browse (guest)
+* Search history (user)
+* Social networks media sharing to Facebook, Twitter or send a mail (guest)
+* Social networks search result sharing (guest)
+* In-site sharing aka recommend media, reviews and search results to a friend (logged user)
+* Statistics (logged user)
+* Discuss with a user (logged user)
+* Viewing lists with watch later list (logged user)
+* Discuss an anime (logged user)
+* Review an anime (logged user)
+* Subscribe to an anime (logged user)
+* Random recommendation in Browse? in detail page? (guest)
+
+### V3
+The V3 is set to be done by the end of [Please insert date here], it should contains the following features :
+* Populate database with more mangas from other providers
+* Populate database with more animes from other providers
+* Populate database with light novels from some providers
+* Search for an light novel (guest)
+* Consult light novel detail page (guest)
+* Watch an light novel (guest)
+* Browse the light novels (logged user)
+* Discuss a light novel (logged user)
+* Review a light novel (logged user)
+* Subscribe to a light novel (guest)
 
 ## Legal Standpoint
 Mango do not own nor store any media data accessible through the site on their servers the data is stored on third party servers and belong to their rightful owners.
