@@ -191,3 +191,25 @@ For now, planned medias are mangas and animes, in the future, we might plan tro 
          * Facebook
          * Google
  * Two Factor Authentification
+
+## Providers
+List of providers we could source.
+ ### Manga
+* MangaFox - http://mangafox.me/directory/
+* Goodmanga - http://www.goodmanga.net/
+* Mangago - http://www.mangago.me/
+* Kissmanga - http://kissmanga.com/
+* AMR, All manga reader- http://allmangasreader.com/
+* MangaZone - http://mangazoneapp.com/* 
+* MangaStream - http://mangastream.com/
+* ZingBox Manga
+* Ffmangareader - http://ffmangareader.appspot.com/
+* Mangapark - http://mangapark.me/
+* MangaHere - http://www.mangahere.co/
+* MangaKoi - http://www.mangakoi.com/
+* Mangaupdates - https://www.mangaupdates.com/
+* MangaOnline - http://mangaonline.top/
+* Mangareader http://www.mangareader.net
+* Bato.to : http://bato.to/
+
+ ### Anime
