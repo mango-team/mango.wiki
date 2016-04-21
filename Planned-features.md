@@ -194,7 +194,7 @@ For now, planned medias are mangas and animes, in the future, we might plan tro 
 
 ## Providers
 List of providers we could source.
- ### Manga
+### Manga
 * MangaFox - http://mangafox.me/directory/
 * Goodmanga - http://www.goodmanga.net/
 * Mangago - http://www.mangago.me/
@@ -211,4 +211,4 @@ List of providers we could source.
 * Mangareader http://www.mangareader.net/
 * Bato - http://bato.to/
 
- ### Anime
+### Anime
