@@ -212,3 +212,11 @@ List of providers we could source.
 * Bato - http://bato.to/
 
 ### Anime
+* Rutube - https://rutube.ru/
+* Gogoanime - http://gogoanime.io/
+* Animestream - http://www.animestreams.net/
+* Animelab - https://www.animelab.com/ (must circumvent geolocalisation block)
+* Animotime - https://animotime.com/
+* Kissanime - https://kissanime.to/
+* Dpstream ?
+* Fullstream?
