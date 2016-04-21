@@ -200,7 +200,7 @@ List of providers we could source.
 * Mangago - http://www.mangago.me/
 * Kissmanga - http://kissmanga.com/
 * AMR, All manga reader- http://allmangasreader.com/
-* MangaZone - http://mangazoneapp.com/* 
+* MangaZone - http://mangazoneapp.com/
 * MangaStream - http://mangastream.com/
 * Ffmangareader - http://ffmangareader.appspot.com/
 * Mangapark - http://mangapark.me/
@@ -208,7 +208,7 @@ List of providers we could source.
 * MangaKoi - http://www.mangakoi.com/
 * Mangaupdates - https://www.mangaupdates.com/
 * MangaOnline - http://mangaonline.top/
-* Mangareader http://www.mangareader.net
-* Bato.to - http://bato.to/
+* Mangareader http://www.mangareader.net/
+* Bato - http://bato.to/
 
  ### Anime
