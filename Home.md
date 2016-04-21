@@ -66,6 +66,9 @@ The V3 is set to be done by the end of [Please insert date here], it should cont
 * Review a light novel (logged user)
 * Subscribe to a light novel (guest)
 
+## License
+[Coming soon]
+
 ## Legal Standpoint
 Mango do not own nor store any media data accessible through the site on their servers the data is stored on third party servers and belong to their rightful owners.
 
