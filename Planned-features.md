@@ -175,7 +175,13 @@ For now, planned medias are mangas and animes, in the future, we might plan tro 
     * Order components
     * Add / Delete components
     * Change the size of components (width, height)
-* Read media in torrent files (epubs first)
+* Read media via torrent files (for light novel epubs)
+* Taking advantage of having multiple providers for a drawing
+    * While reading, the next page is loaded from the fastest source determined by statistics for each provider,
+    * If page takes too long to be displayed or it fails to display altogether, get the page from the next fastest provider
+    * Other technical solution to dertermine the fastest provider would be to ping the provider before displaying the image
+    * When reaching the last page of the last chapter of the current provider and asking for the next chapter, check if another provider has the next chapter (because sometimes providers do not have the latest releases)
+
 
 ## Music
 * Play music in the background
