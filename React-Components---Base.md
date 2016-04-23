@@ -1,3 +1,4 @@
+``````
 <Header>
 	<Logo/>
 	<SearchBar />
@@ -29,3 +30,4 @@
 	<MainContent />
 </PageContent>
 <Footer />
+``````
