@@ -16,8 +16,7 @@
 
 **Material UI**
 
-* [Material UI](http://www.material-ui.com/)
-* [Github](https://github.com/callemall/material-ui)
+* [React Toolbox](http://react-toolbox.com/#/install)
 
 **ElasticSearch**
 
