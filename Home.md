@@ -69,6 +69,7 @@ The V3 is set to be done by the end of [Please insert date here], it should cont
 ## How to run Mango
 * Install React Toolbox
  npm install --save classnames normalize.css react@0.14.8 react-addons-css-transition-group react-dom react-toolbox
+
 ## License
 [Coming soon]
 
