@@ -71,8 +71,7 @@ The V3 is set to be done by the end of [Please insert date here], it should cont
  npm install --save classnames normalize.css react@0.14.8 react-addons-css-transition-group react-dom react-toolbox
 
 ## License
-**Apache-2.0**
-See http://www.apache.org/licenses/LICENSE-2.0 for further detail.
+This project is licensed under the terms of the [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0)
 
 ## Legal Standpoint
 Mango do not own nor store any media data accessible through the site on their servers the data is stored on third party servers and belong to their rightful owners.
